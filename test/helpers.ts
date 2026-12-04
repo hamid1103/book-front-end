@@ -13,5 +13,5 @@ export const book: Book = {
     description: 'Een week uit het leven van Frits van Egters.',
     readingLevel: ['B2'],
     tags: ['klassieker'],
-    materialType: 'Boek'
+    materialType: 'Book'
 };
