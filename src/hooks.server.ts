@@ -1,4 +1,4 @@
-import type { Handle, HandleFetch, HandleServerError } from '@sveltejs/kit';
+import type { Handle, HandleFetch, HandleServerError } from '@sveltejs/kit/hooks';
 import { BACKEND_URL } from '$lib/server/api';
 
 export const handle: Handle = async ({ event, resolve }) => {
