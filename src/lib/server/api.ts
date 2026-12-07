@@ -1,8 +1,9 @@
-import { env } from '$env/dynamic/private';
+import { BACKEND_URL } from '$app/env/private';
 import createClient from 'openapi-fetch';
 import type { paths } from '$lib/api';
 
-export const BACKEND_URL = env.BACKEND_URL ?? 'http://localhost:3000';
+// Default and validation live in src/env.ts; re-exported so routes keep importing it from here.
+export { BACKEND_URL };
 
 /**
  * Typed client for the fastify-backend. Paths, params, bodies and responses all come from

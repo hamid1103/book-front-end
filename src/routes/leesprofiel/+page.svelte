@@ -58,6 +58,7 @@
     let loaded = $state(false);
 
     beforeNavigate((e) => {
+        if (e.shallow && e.type === 'goto') return;
         if (!HasUnsavedUpdates) return;
         //Closing the tab or typing a new URL can't use confirm(), cancelling shows the browser's own dialog
         if (e.type === 'leave') {
@@ -124,10 +125,12 @@
     <h1 class="font-display text-2xl font-bold text-ink md:text-4xl">
         Vertel ons wat je graag leest
     </h1>
-    <span class="text-md font-display font-bold text-ink-soft md:w-3/5 md:text-2xl"
-        >We gebruiken dit om leesadvies op maat te geven. Dit duurt ongeveer 2 minuten. Je
-        antwoorden worden automatisch bewaard, ook als je per ongeluk wegnavigeert.</span
-    >
+
+    <span class="text-md font-display font-bold text-ink-soft md:w-3/5 md:text-2xl">
+        We gebruiken dit om leesadvies op maat te geven. Dit duurt ongeveer 2 minuten. Je antwoorden
+        worden automatisch bewaard, ook als je per ongeluk wegnavigeert.
+    </span>
+
     <p class="font-body text-ink-soft">
         Vragen met een <span class="font-bold text-accent">*</span> zijn verplicht. Kies bij Favoriete
         Thema's minstens één thema.
