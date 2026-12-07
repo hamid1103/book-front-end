@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { BACKEND_URL } from '$lib/server/api';
+import { BACKEND_URL } from '#lib/server/api.ts';
 import type { PageServerLoad } from './$types';
 
 //There is no length in the data, so the material type stands in for it (same mapping as the backend AdviceService)

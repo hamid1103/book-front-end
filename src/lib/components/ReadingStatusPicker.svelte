@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { READING_STATUS_LABELS, type ReadingStatus } from '$lib/types';
+    import { READING_STATUS_LABELS, type ReadingStatus } from '#lib/types.ts';
 
     let {
         bookId,

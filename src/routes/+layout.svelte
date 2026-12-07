@@ -1,10 +1,10 @@
 <script lang="ts">
     import './layout.css';
-    import favicon from '$lib/assets/favicon.svg';
+    import favicon from '#lib/assets/favicon.svg';
     import { page, navigating } from '$app/state';
     import { refreshAll } from '$app/navigation';
     import { fly } from 'svelte/transition';
-    import { notice, clearNotice } from '$lib/notice.svelte';
+    import { notice, clearNotice } from '#lib/notice.svelte.ts';
     let { data, children } = $props();
     let user = $derived(data.user);
 

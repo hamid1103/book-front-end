@@ -130,7 +130,7 @@ Each route folder holds up to two files:
 - **`+page.server.ts`** runs on the server only. `load` fetches what the page needs from the backend, and `actions` handle form posts (saving, linking, …). Guards like `requireRole(locals, 'teacher')` go at the top of both.
 - **`+page.svelte`** shows the data. It gets the result of `load` as `data` and the result of an action as `form`.
 
-Forms are plain HTML forms with `use:enhance`, so they also work without JavaScript. The heart button and the read status on `/leeslijst` are the exceptions: they call `$lib/readingList.ts`, which posts to `/api/leeslijst`, so the page doesn't reload.
+Forms are plain HTML forms with `use:enhance`, so they also work without JavaScript. The heart button and the read status on `/leeslijst` are the exceptions: they call `#lib/readingList.ts`, which posts to `/api/leeslijst`, so the page doesn't reload.
 
 ### Components
 
@@ -168,10 +168,10 @@ backend route schemas ──(npm run gen:openapi)──▶ fastify-backend/opena
 
 **After the backend changes a route, run `npm run gen:api` and then `npm run check`.** Every page that uses the changed route the wrong way now shows a type error.
 
-Call the backend with the typed client from `$lib/server/api` ([openapi-fetch](https://openapi-ts.dev/openapi-fetch/)). Paths, params, bodies and responses are all checked against the backend:
+Call the backend with the typed client from `#lib/server/api.ts` ([openapi-fetch](https://openapi-ts.dev/openapi-fetch/)). Paths, params, bodies and responses are all checked against the backend:
 
 ```ts
-import { api } from '$lib/server/api';
+import { api } from '#lib/server/api.ts';
 
 export const load: PageServerLoad = async ({ fetch }) => {
     const {
@@ -220,7 +220,7 @@ The code follows the official [Svelte 5](https://svelte.dev/docs/svelte) and [Sv
 
 - Every `<script>` is `lang="ts"`, and `tsconfig.json` has `strict` on. `npm run check` must pass with 0 errors.
 - Types the backend sends back live in `src/lib/types.ts`, derived from the generated `src/lib/api.d.ts`. Import them from there instead of writing a type inline in a page, and never write out a backend type's fields by hand.
-- Call the backend with `api(fetch)` from `$lib/server/api` instead of raw `fetch`, so requests and responses are type-checked.
+- Call the backend with `api(fetch)` from `#lib/server/api` instead of raw `fetch`, so requests and responses are type-checked.
 - Type component props in the `$props()` destructuring: `let {book, onToggle}: {book: Book, onToggle?: () => void} = $props();`
 - Type load functions and actions with the generated `./$types` (`PageServerLoad`, `Actions`, `PageProps`).
 

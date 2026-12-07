@@ -1,6 +1,6 @@
 <script lang="ts">
-    import { LENGTH_LABELS, MOTIVATION_LABELS, type ReadingProfile } from '$lib/types';
-    import Badge from '$lib/components/Badge.svelte';
+    import { LENGTH_LABELS, MOTIVATION_LABELS, type ReadingProfile } from '#lib/types.ts';
+    import Badge from '#lib/components/Badge.svelte';
 
     let { profile }: { profile: ReadingProfile | null } = $props();
 </script>

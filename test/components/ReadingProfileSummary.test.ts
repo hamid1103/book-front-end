@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import ReadingProfileSummary from '$lib/components/ReadingProfileSummary.svelte';
+import ReadingProfileSummary from '#lib/components/ReadingProfileSummary.svelte';
 
 describe('ReadingProfileSummary', () => {
     it('shows a message without a profile', () => {

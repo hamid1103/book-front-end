@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import ErrorState from '$lib/components/ErrorState.svelte';
+import ErrorState from '#lib/components/ErrorState.svelte';
 
 describe('ErrorState', () => {
     it('explains a 404 in Dutch and links home', () => {

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import SearchForm from '$lib/components/SearchForm.svelte';
+import SearchForm from '#lib/components/SearchForm.svelte';
 
 describe('SearchForm', () => {
     it('renders a search field with the given value', () => {

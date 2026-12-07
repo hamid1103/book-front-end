@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
-import ChoiceGroup from '$lib/components/ChoiceGroup.svelte';
+import ChoiceGroup from '#lib/components/ChoiceGroup.svelte';
 
 const options = [
     { value: 'A2', label: 'A2' },

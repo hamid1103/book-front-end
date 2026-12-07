@@ -2,8 +2,8 @@
     import { onMount, untrack } from 'svelte';
     import { enhance } from '$app/forms';
     import { beforeNavigate, goto } from '$app/navigation';
-    import ChoiceGroup, { type Choice } from '$lib/components/ChoiceGroup.svelte';
-    import { LENGTH_LABELS, MOTIVATION_LABELS, type ReadingProfile } from '$lib/types';
+    import ChoiceGroup, { type Choice } from '#lib/components/ChoiceGroup.svelte';
+    import { LENGTH_LABELS, MOTIVATION_LABELS, type ReadingProfile } from '#lib/types.ts';
     let { data, form } = $props();
 
     //Turns a value -> label map into the options of a ChoiceGroup

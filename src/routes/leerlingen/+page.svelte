@@ -1,9 +1,9 @@
 <script lang="ts">
     import type { PageProps } from './$types';
-    import ReadingProfileSummary from '$lib/components/ReadingProfileSummary.svelte';
-    import Avatar from '$lib/components/Avatar.svelte';
-    import EmptyState from '$lib/components/EmptyState.svelte';
-    import PageHeader from '$lib/components/PageHeader.svelte';
+    import ReadingProfileSummary from '#lib/components/ReadingProfileSummary.svelte';
+    import Avatar from '#lib/components/Avatar.svelte';
+    import EmptyState from '#lib/components/EmptyState.svelte';
+    import PageHeader from '#lib/components/PageHeader.svelte';
 
     let { data }: PageProps = $props();
 </script>

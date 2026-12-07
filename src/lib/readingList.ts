@@ -1,5 +1,5 @@
-import type { Book, ReadingList, ReadingStatus } from '$lib/types';
-import { showNotice } from '$lib/notice.svelte';
+import type { Book, ReadingList, ReadingStatus } from '#lib/types.ts';
+import { showNotice } from '#lib/notice.svelte.ts';
 
 // Client-side helpers for the /api/leeslijst proxy. They return null when the request failed,
 // so callers can keep their current state. The error message is shown by the layout

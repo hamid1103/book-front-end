@@ -1,12 +1,12 @@
 <script lang="ts">
     import type { PageProps } from './$types';
-    import BookCard from '$lib/components/BookCard.svelte';
-    import ReadingStatusPicker from '$lib/components/ReadingStatusPicker.svelte';
-    import ChoiceGroup from '$lib/components/ChoiceGroup.svelte';
-    import EmptyState from '$lib/components/EmptyState.svelte';
-    import PageHeader from '$lib/components/PageHeader.svelte';
-    import type { Book, ReadingStatus } from '$lib/types';
-    import { removeFromReadingList, setReadingStatus } from '$lib/readingList';
+    import BookCard from '#lib/components/BookCard.svelte';
+    import ReadingStatusPicker from '#lib/components/ReadingStatusPicker.svelte';
+    import ChoiceGroup from '#lib/components/ChoiceGroup.svelte';
+    import EmptyState from '#lib/components/EmptyState.svelte';
+    import PageHeader from '#lib/components/PageHeader.svelte';
+    import type { Book, ReadingStatus } from '#lib/types.ts';
+    import { removeFromReadingList, setReadingStatus } from '#lib/readingList.ts';
 
     let { data }: PageProps = $props();
 

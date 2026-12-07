@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import AuthForm from '$lib/components/AuthForm.svelte';
+import AuthForm from '#lib/components/AuthForm.svelte';
 import { text } from '../helpers';
 
 // enhance only works inside a SvelteKit app, so replace it with a no-op action

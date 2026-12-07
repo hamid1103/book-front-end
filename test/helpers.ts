@@ -1,5 +1,5 @@
 import { createRawSnippet } from 'svelte';
-import type { Book } from '$lib/types';
+import type { Book } from '#lib/types.ts';
 
 // Turns plain text into a snippet, for components that take children
 export const text = (value: string) =>

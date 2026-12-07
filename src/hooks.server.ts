@@ -1,5 +1,5 @@
 import type { Handle, HandleFetch, HandleServerError } from '@sveltejs/kit/hooks';
-import { BACKEND_URL } from '$lib/server/api';
+import { BACKEND_URL } from '#lib/server/api.ts';
 
 export const handle: Handle = async ({ event, resolve }) => {
     const token = event.cookies.get('jwt');

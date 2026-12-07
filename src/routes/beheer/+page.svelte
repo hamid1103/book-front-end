@@ -1,10 +1,10 @@
 <script lang="ts">
     import { enhance } from '$app/forms';
     import type { PageProps } from './$types';
-    import type { Role } from '$lib/types';
-    import Badge, { type BadgeVariant } from '$lib/components/Badge.svelte';
-    import PageHeader from '$lib/components/PageHeader.svelte';
-    import SearchForm from '$lib/components/SearchForm.svelte';
+    import type { Role } from '#lib/types.ts';
+    import Badge, { type BadgeVariant } from '#lib/components/Badge.svelte';
+    import PageHeader from '#lib/components/PageHeader.svelte';
+    import SearchForm from '#lib/components/SearchForm.svelte';
 
     let { data, form }: PageProps = $props();
 

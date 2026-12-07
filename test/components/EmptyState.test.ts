@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import EmptyState from '$lib/components/EmptyState.svelte';
+import EmptyState from '#lib/components/EmptyState.svelte';
 import { text } from '../helpers';
 
 describe('EmptyState', () => {

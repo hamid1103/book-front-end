@@ -1,8 +1,8 @@
-import { BACKEND_URL } from '$lib/server/api';
-import { backendMessage, requireRole } from '$lib/server/auth';
+import { BACKEND_URL } from '#lib/server/api.ts';
+import { backendMessage, requireRole } from '#lib/server/auth.ts';
 import { error, fail } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
-import type { Teacher } from '$lib/types';
+import type { Teacher } from '#lib/types.ts';
 
 export const load: PageServerLoad = async ({ fetch, locals }) => {
     requireRole(locals, 'student');

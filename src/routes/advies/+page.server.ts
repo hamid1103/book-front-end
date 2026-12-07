@@ -1,7 +1,7 @@
 import type { PageServerLoad } from './$types';
-import { BACKEND_URL } from '$lib/server/api';
+import { BACKEND_URL } from '#lib/server/api.ts';
 import { error } from '@sveltejs/kit';
-import type { Book, ReadingList } from '$lib/types';
+import type { Book, ReadingList } from '#lib/types.ts';
 
 // The advice is streamed: the page (with skeletons) is sent right away and the books follow when the backend is done.
 // It's personal advice, so there's nothing for search engines to miss here

@@ -1,8 +1,8 @@
-import { BACKEND_URL } from '$lib/server/api';
-import { backendMessage, requireRole } from '$lib/server/auth';
+import { BACKEND_URL } from '#lib/server/api.ts';
+import { backendMessage, requireRole } from '#lib/server/auth.ts';
 import { error, fail } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
-import type { Account } from '$lib/types';
+import type { Account } from '#lib/types.ts';
 
 //Only these can be set from the panel, admins are still made with the assign:role script
 const ASSIGNABLE = ['student', 'teacher'];

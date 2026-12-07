@@ -1,6 +1,6 @@
 <script lang="ts">
     import { page } from '$app/state';
-    import ErrorState from '$lib/components/ErrorState.svelte';
+    import ErrorState from '#lib/components/ErrorState.svelte';
 </script>
 
 <!-- Shown for every failed page (404, error() in a load, unexpected crashes), inside the normal layout -->

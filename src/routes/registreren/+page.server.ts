@@ -1,6 +1,6 @@
 import { fail, redirect } from '@sveltejs/kit';
-import { BACKEND_URL } from '$lib/server/api';
-import { backendMessage, setSession } from '$lib/server/auth';
+import { BACKEND_URL } from '#lib/server/api.ts';
+import { backendMessage, setSession } from '#lib/server/auth.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 const MIN_PASSWORD_LENGTH = 8;

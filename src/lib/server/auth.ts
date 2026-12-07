@@ -1,5 +1,5 @@
 import { redirect, type Cookies } from '@sveltejs/kit';
-import type { Role } from '$lib/types';
+import type { Role } from '#lib/types.ts';
 
 // Page guard: logged out users go to /inloggen, users with another role back to the homepage.
 // The backend checks the role too, this only keeps users away from pages they can't use

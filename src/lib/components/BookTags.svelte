@@ -1,6 +1,6 @@
 <script lang="ts">
-    import type { Book } from '$lib/types';
-    import Badge from '$lib/components/Badge.svelte';
+    import type { Book } from '#lib/types.ts';
+    import Badge from '#lib/components/Badge.svelte';
 
     // Reading levels, genres and tags of a book, shown on cards and in the homepage carousel
     let { book }: { book: Book } = $props();

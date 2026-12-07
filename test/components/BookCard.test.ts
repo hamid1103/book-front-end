@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
-import BookCard from '$lib/components/BookCard.svelte';
+import BookCard from '#lib/components/BookCard.svelte';
 import { book } from '../helpers';
 
 describe('BookCard', () => {

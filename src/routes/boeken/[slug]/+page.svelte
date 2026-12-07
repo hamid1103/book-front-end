@@ -1,10 +1,10 @@
 <script lang="ts">
     import type { PageProps } from './$types';
-    import BookCover from '$lib/components/BookCover.svelte';
-    import BookTags from '$lib/components/BookTags.svelte';
-    import ReadingStatusPicker from '$lib/components/ReadingStatusPicker.svelte';
-    import type { ReadingStatus } from '$lib/types';
-    import { setReadingStatus, toggleReadingListEntry } from '$lib/readingList';
+    import BookCover from '#lib/components/BookCover.svelte';
+    import BookTags from '#lib/components/BookTags.svelte';
+    import ReadingStatusPicker from '#lib/components/ReadingStatusPicker.svelte';
+    import type { ReadingStatus } from '#lib/types.ts';
+    import { setReadingStatus, toggleReadingListEntry } from '#lib/readingList.ts';
 
     let { data }: PageProps = $props();
 

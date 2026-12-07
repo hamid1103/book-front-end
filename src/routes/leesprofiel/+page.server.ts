@@ -1,6 +1,6 @@
 import type { Actions, PageServerLoad } from './$types';
-import { api } from '$lib/server/api';
-import { LENGTH_LABELS, MOTIVATION_LABELS, type ReadingProfile } from '$lib/types';
+import { api } from '#lib/server/api.ts';
+import { LENGTH_LABELS, MOTIVATION_LABELS, type ReadingProfile } from '#lib/types.ts';
 import { error, fail, redirect } from '@sveltejs/kit';
 
 const LANGUAGE_LEVELS: ReadingProfile['languageLevel'][] = ['A2', 'B1', 'B2', 'C1'];

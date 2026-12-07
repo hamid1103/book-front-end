@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
-import Heart from '$lib/components/Heart.svelte';
+import Heart from '#lib/components/Heart.svelte';
 
 describe('Heart', () => {
     it('uses the label as accessible name', () => {

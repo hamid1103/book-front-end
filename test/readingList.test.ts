@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { clearNotice, notice } from '$lib/notice.svelte';
-import { setReadingStatus, toggleReadingListEntry } from '$lib/readingList';
+import { clearNotice, notice } from '#lib/notice.svelte.ts';
+import { setReadingStatus, toggleReadingListEntry } from '#lib/readingList.ts';
 
 const respond = (status: number, body: object = {}) =>
     vi.fn().mockResolvedValue(new Response(JSON.stringify(body), { status }));

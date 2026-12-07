@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
-import { BACKEND_URL } from '$lib/server/api';
+import { BACKEND_URL } from '#lib/server/api.ts';
 import type { PageServerLoad } from './$types';
-import type { Book, ReadingList } from '$lib/types';
+import type { Book, ReadingList } from '#lib/types.ts';
 
 export const load: PageServerLoad = async ({ params, fetch, locals }) => {
     const req = await fetch(`${BACKEND_URL}/books/${params.slug}`);

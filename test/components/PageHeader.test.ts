@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import PageHeader from '$lib/components/PageHeader.svelte';
+import PageHeader from '#lib/components/PageHeader.svelte';
 import { text } from '../helpers';
 
 describe('PageHeader', () => {

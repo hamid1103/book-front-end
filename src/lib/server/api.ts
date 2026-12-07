@@ -1,6 +1,6 @@
 import { BACKEND_URL } from '$app/env/private';
 import createClient from 'openapi-fetch';
-import type { paths } from '$lib/api';
+import type { paths } from '#lib/api';
 
 // Default and validation live in src/env.ts; re-exported so routes keep importing it from here.
 export { BACKEND_URL };

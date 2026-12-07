@@ -1,6 +1,6 @@
 <script lang="ts">
-    import BookCover from '$lib/components/BookCover.svelte';
-    import BookTags from '$lib/components/BookTags.svelte';
+    import BookCover from '#lib/components/BookCover.svelte';
+    import BookTags from '#lib/components/BookTags.svelte';
 
     let { data } = $props();
 

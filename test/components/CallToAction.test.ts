@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import CallToAction from '$lib/components/CallToAction.svelte';
+import CallToAction from '#lib/components/CallToAction.svelte';
 
 describe('CallToAction', () => {
     it('shows the text and the link', () => {

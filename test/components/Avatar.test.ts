@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import Avatar from '$lib/components/Avatar.svelte';
+import Avatar from '#lib/components/Avatar.svelte';
 
 describe('Avatar', () => {
     it('shows the first letter in uppercase', () => {

@@ -1,5 +1,5 @@
 <script lang="ts">
-    import type { Book } from '$lib/types';
+    import type { Book } from '#lib/types.ts';
 
     let { book, size = 'sm' }: { book: Book; size?: 'sm' | 'lg' } = $props();
 

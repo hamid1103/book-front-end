@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import FormField from '$lib/components/FormField.svelte';
+import FormField from '#lib/components/FormField.svelte';
 
 describe('FormField', () => {
     it('links the label to the input', () => {

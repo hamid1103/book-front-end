@@ -1,6 +1,6 @@
 // The API types are generated from the backend's OpenAPI spec, don't write them by hand here.
 // After changing a backend route: `npm run gen:openapi` in fastify-backend, then `npm run gen:api` here.
-import type { components, paths } from '$lib/api';
+import type { components, paths } from '#lib/api';
 
 type Schemas = components['schemas'];
 // JSON body of a backend response, e.g. ApiResponse<'/teachers', 'get'>

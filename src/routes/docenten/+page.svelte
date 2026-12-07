@@ -1,10 +1,10 @@
 <script lang="ts">
     import { enhance } from '$app/forms';
     import type { PageProps } from './$types';
-    import Avatar from '$lib/components/Avatar.svelte';
-    import Badge from '$lib/components/Badge.svelte';
-    import EmptyState from '$lib/components/EmptyState.svelte';
-    import PageHeader from '$lib/components/PageHeader.svelte';
+    import Avatar from '#lib/components/Avatar.svelte';
+    import Badge from '#lib/components/Badge.svelte';
+    import EmptyState from '#lib/components/EmptyState.svelte';
+    import PageHeader from '#lib/components/PageHeader.svelte';
 
     let { data, form }: PageProps = $props();
 

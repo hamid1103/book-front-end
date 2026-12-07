@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
-import BookTags from '$lib/components/BookTags.svelte';
+import BookTags from '#lib/components/BookTags.svelte';
 import { book } from '../helpers';
 
 describe('BookTags', () => {

@@ -1,6 +1,6 @@
 import { fail, redirect } from '@sveltejs/kit';
-import { BACKEND_URL } from '$lib/server/api';
-import { setSession } from '$lib/server/auth';
+import { BACKEND_URL } from '#lib/server/api.ts';
+import { setSession } from '#lib/server/auth.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async ({ locals }) => {

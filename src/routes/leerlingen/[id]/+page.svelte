@@ -1,12 +1,12 @@
 <script lang="ts">
     import { enhance } from '$app/forms';
     import type { PageProps } from './$types';
-    import BookCard from '$lib/components/BookCard.svelte';
-    import ReadingProfileSummary from '$lib/components/ReadingProfileSummary.svelte';
-    import Badge, { type BadgeVariant } from '$lib/components/Badge.svelte';
-    import PageHeader from '$lib/components/PageHeader.svelte';
-    import SearchForm from '$lib/components/SearchForm.svelte';
-    import { READING_STATUS_LABELS, type ReadingStatus } from '$lib/types';
+    import BookCard from '#lib/components/BookCard.svelte';
+    import ReadingProfileSummary from '#lib/components/ReadingProfileSummary.svelte';
+    import Badge, { type BadgeVariant } from '#lib/components/Badge.svelte';
+    import PageHeader from '#lib/components/PageHeader.svelte';
+    import SearchForm from '#lib/components/SearchForm.svelte';
+    import { READING_STATUS_LABELS, type ReadingStatus } from '#lib/types.ts';
 
     let { data, form }: PageProps = $props();
 

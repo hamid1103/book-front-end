@@ -1,5 +1,5 @@
 import { json, type RequestHandler } from '@sveltejs/kit';
-import { BACKEND_URL } from '$lib/server/api';
+import { BACKEND_URL } from '#lib/server/api.ts';
 
 // Use SvelteKit's fetch so handleFetch adds the Authorization header
 async function forward(fetch: typeof globalThis.fetch, method: string, body: object) {

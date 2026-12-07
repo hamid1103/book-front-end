@@ -1,10 +1,10 @@
 <script lang="ts">
-    import BookCard from '$lib/components/BookCard.svelte';
-    import BookCardSkeleton from '$lib/components/BookCardSkeleton.svelte';
-    import CallToAction from '$lib/components/CallToAction.svelte';
-    import EmptyState from '$lib/components/EmptyState.svelte';
-    import PageHeader from '$lib/components/PageHeader.svelte';
-    import { toggleReadingListEntry } from '$lib/readingList';
+    import BookCard from '#lib/components/BookCard.svelte';
+    import BookCardSkeleton from '#lib/components/BookCardSkeleton.svelte';
+    import CallToAction from '#lib/components/CallToAction.svelte';
+    import EmptyState from '#lib/components/EmptyState.svelte';
+    import PageHeader from '#lib/components/PageHeader.svelte';
+    import { toggleReadingListEntry } from '#lib/readingList.ts';
 
     const { data } = $props();
 

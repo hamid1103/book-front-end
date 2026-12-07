@@ -4,12 +4,12 @@
     import { untrack } from 'svelte';
     import { SvelteURLSearchParams } from 'svelte/reactivity';
     import type { PageProps } from './$types';
-    import BookCard from '$lib/components/BookCard.svelte';
-    import BookCardSkeleton from '$lib/components/BookCardSkeleton.svelte';
-    import ChoiceGroup, { type Choice } from '$lib/components/ChoiceGroup.svelte';
-    import Pagination from '$lib/components/Pagination.svelte';
-    import PageHeader from '$lib/components/PageHeader.svelte';
-    import { toggleReadingListEntry } from '$lib/readingList';
+    import BookCard from '#lib/components/BookCard.svelte';
+    import BookCardSkeleton from '#lib/components/BookCardSkeleton.svelte';
+    import ChoiceGroup, { type Choice } from '#lib/components/ChoiceGroup.svelte';
+    import Pagination from '#lib/components/Pagination.svelte';
+    import PageHeader from '#lib/components/PageHeader.svelte';
+    import { toggleReadingListEntry } from '#lib/readingList.ts';
     let { data }: PageProps = $props();
     // $derived (not $state) so these update when load reruns after goto
     let meta = $derived(data.meta);

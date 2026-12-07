@@ -7,7 +7,7 @@ declare global {
             id: string;
             email: string;
             userName: string;
-            role: import('$lib/types').Role;
+            role: import('#lib/types.ts').Role;
         }
         interface Locals {
             user: User | null;

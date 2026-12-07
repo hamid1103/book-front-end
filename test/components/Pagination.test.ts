@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
-import Pagination from '$lib/components/Pagination.svelte';
+import Pagination from '#lib/components/Pagination.svelte';
 
 describe('Pagination', () => {
     it('shows the result range', () => {

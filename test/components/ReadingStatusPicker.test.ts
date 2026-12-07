@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
-import ReadingStatusPicker from '$lib/components/ReadingStatusPicker.svelte';
+import ReadingStatusPicker from '#lib/components/ReadingStatusPicker.svelte';
 
 describe('ReadingStatusPicker', () => {
     it('checks the current status', () => {

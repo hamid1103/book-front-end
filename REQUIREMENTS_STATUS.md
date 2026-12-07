@@ -78,7 +78,7 @@ The catalogue data is too thin for real matching: 183 items, no genres, only ~40
     - `/leeslijst` can be filtered by status (with counts) and shows "X van Y gelezen".
 - ✅ Removing a book from the list also drops its status (backend).
 - ✅ The list is personal (filtered on `userID`); linked teachers can view it and add to it (see FR6).
-- The client calls live in `$lib/readingList.ts`, shared by `/boeken`, `/advies` and `/leeslijst`.
+- The client calls live in `#lib/readingList.ts`, shared by `/boeken`, `/advies` and `/leeslijst`.
 
 ### FR6 – Teachers can view reading lists ✅
 
@@ -89,7 +89,7 @@ Backend: `fastify-backend/src/Controllers/StudentTeacherController.ts`, guarded 
 - ✅ `/leerlingen/[id]` shows a linked student's reading list with the read status per book (read-only), and their profile. Unlinked students give a 404 from the backend, and the page shows that as an error.
 - ✅ On that page the teacher searches the catalogue by title and adds an item with "Toevoegen" (`POST /students/:id/readinglist`). Books already on the list show "Staat al op de lijst".
 - ✅ The backend enforces roles: student routes need `student`, teacher routes need `teacher` (403 otherwise), and the teacher routes only work for linked students.
-- ✅ The frontend guards both pages (`$lib/server/auth.ts`): logged out → `/inloggen`, wrong role → `/` (NFR6). The nav shows "Docenten" to students and "Leerlingen" to teachers.
+- ✅ The frontend guards both pages (`#lib/server/auth.ts`): logged out → `/inloggen`, wrong role → `/` (NFR6). The nav shows "Docenten" to students and "Leerlingen" to teachers.
 
 ---
 
@@ -102,8 +102,8 @@ Backend: `fastify-backend/src/Controllers/StudentTeacherController.ts`, guarded 
     - Forms: `ChoiceGroup` (a `<fieldset>` of radio/checkbox pills, used by `/leesprofiel`, the `/boeken` filters and the `/leeslijst` status tabs), `ReadingStatusPicker`, `SearchForm` (`/beheer`, `/leerlingen/[id]`), `AuthForm` + `FormField` (`/inloggen`, `/registreren`).
     - Layout: `PageHeader`, `EmptyState`, `CallToAction` (`/advies`), `Pagination` (`/boeken`), `Avatar`, `Badge` (tags, reading status, roles, "Gekoppeld"), `ReadingProfileSummary`.
 - ✅ The duplicates are gone: the 10 copy-pasted pills on `/leesprofiel`, the homepage hero (one block, text depends on login), the 4 call-to-actions on `/advies` (one responsive component), the pagination buttons, and the carousel tag pills.
-- ✅ Shared types live in `$lib/types` (`Book`, `ReadingProfile`, `ReadingList`, `Role`, ...). The inline `Book` type and the profile type on `/leesprofiel` use them now, and `App.User.role` is the `Role` type.
-- ✅ The SvelteKit server-load → backend pattern is used consistently, client calls go through `$lib/readingList.ts`.
+- ✅ Shared types live in `#lib/types` (`Book`, `ReadingProfile`, `ReadingList`, `Role`, ...). The inline `Book` type and the profile type on `/leesprofiel` use them now, and `App.User.role` is the `Role` type.
+- ✅ The SvelteKit server-load → backend pattern is used consistently, client calls go through `#lib/readingList.ts`.
 - ✅ The unused `src/lib/GeneralState.svelte.ts` has been removed; the homepage reads the user from the layout data.
 
 ### NFR2 – README ✅

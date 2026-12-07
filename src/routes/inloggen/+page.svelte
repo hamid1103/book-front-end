@@ -1,6 +1,6 @@
 <script lang="ts">
-    import AuthForm from '$lib/components/AuthForm.svelte';
-    import FormField from '$lib/components/FormField.svelte';
+    import AuthForm from '#lib/components/AuthForm.svelte';
+    import FormField from '#lib/components/FormField.svelte';
     import type { PageProps } from './$types';
 
     let { form }: PageProps = $props();

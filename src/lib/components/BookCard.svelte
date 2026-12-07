@@ -1,8 +1,8 @@
 <script lang="ts">
-    import type { Book } from '$lib/types';
-    import Heart from '$lib/components/Heart.svelte';
-    import BookCover from '$lib/components/BookCover.svelte';
-    import BookTags from '$lib/components/BookTags.svelte';
+    import type { Book } from '#lib/types.ts';
+    import Heart from '#lib/components/Heart.svelte';
+    import BookCover from '#lib/components/BookCover.svelte';
+    import BookTags from '#lib/components/BookTags.svelte';
     import type { Snippet } from 'svelte';
 
     // The heart is only shown when onToggle is passed (e.g. not for logged out users)
