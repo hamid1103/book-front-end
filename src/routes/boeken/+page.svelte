@@ -50,10 +50,10 @@
 
     function goToPage(targetPage: number) {
         // Copy keeps repeated filters such as level=A&level=B
-        const query = new SvelteURLSearchParams(page.url.searchParams);
+        const query = new SvelteURLSearchParams(page.url.search);
         query.set('page', String(targetPage));
         query.set('limit', String(meta.limit));
-        goto('?' + query.toString(), { noScroll: true, keepFocus: true });
+        goto('?' + query.toString(), { reset: false });
     }
 </script>
 

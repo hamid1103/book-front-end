@@ -29,10 +29,10 @@ export const handleFetch: HandleFetch = async ({ event, request, fetch }) => {
     return fetch(request);
 };
 
-// Only runs for unexpected errors (not error() calls). Logs the details on the server, the page only
-// gets SvelteKit's safe message ("Internal Error"), which ErrorState replaces with a Dutch explanation
-export const handleError: HandleServerError = ({ error, event, status, message }) => {
-    if (status !== 404)
+// SvelteKit 3 runs this for every error, error() calls included (kind 'app'). Only unexpected ones are
+// logged on the server. Returning nothing keeps SvelteKit's safe message ("Internal Error"), which
+// ErrorState replaces with a Dutch explanation
+export const handleError: HandleServerError = ({ kind, error, event }) => {
+    if (kind === 'unknown' || (kind === 'framework' && error.status !== 404))
         console.error(`${event.request.method} ${event.url.pathname} failed:`, error);
-    return { message };
 };
