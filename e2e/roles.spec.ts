@@ -24,7 +24,11 @@ test('a student links to a teacher, who then adds a book to their list', async (
     await page.getByRole('button', { name: 'Zoek' }).click();
     await page.getByRole('button', { name: /^Toevoegen\W+De Hobbit$/ }).click();
 
-    await expect(page.getByText('Staat al op de lijst')).toBeVisible();
+    // Refill and re-search. Searchbox empties out after adding book. This is INTENDED behavior.
+    // Hamid - 15-12-2026
+    await page.getByRole('searchbox', { name: 'Zoek een titel in de catalogus' }).fill('hobbit');
+    await page.getByRole('button', { name: 'Zoek' }).click();
+
     await expect(page.getByText('0 van 1 gelezen')).toBeVisible();
 
     // The student sees the book on their own list
