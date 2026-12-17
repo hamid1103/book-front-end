@@ -40,7 +40,7 @@ jobs:
               run: python scripts/docgen.py
 
             - name: Open docs PR
-              uses: peter-evans/create-pull-request@v6
+              uses: peter-evans/create-pull-request@v7
               with:
                   token: ${{ secrets.DOCGEN_TOKEN }} # GITHUB_TOKEN PRs do not trigger CI
                   branch: docgen/update
