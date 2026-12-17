@@ -3,6 +3,14 @@
 ## Unreleased
 
 ### Added
+- Added docgen output files to `.prettierignore` so generated documentation is excluded from formatting checks
+
+### Changed
+- Updated `deploy.yml` workflow to ignore changes to docgen files, avoiding unnecessary deployments
+- Refreshed `CHANGELOG.md` and module documentation, including new docgen state tracking (`docs/.docgen-state`)
+
+
+### Added
 - New Dutch-language routes: `/boeken` (catalogue with search and pagination), `/boeken/[slug]`, `/leeslijst`, `/leesprofiel`, `/advies`, `/leerlingen` and `/leerlingen/[id]`, `/docenten`, `/beheer`, `/inloggen`, `/registreren`, and `/uitloggen`
 - Rich component library: `BookCard`, `BookCover`, `BookTags`, `BookCardSkeleton`, `AuthForm`, `ChoiceGroup`, `ReadingStatusPicker`, `ReadingProfileSummary`, `Pagination`, `SearchForm`, `FormField`, `ErrorState`, `EmptyState`, `PageHeader`, `CallToAction`, `Badge`, `Avatar`, and `Heart`
 - General styling, error handling, custom error page (`error.html`), and mobile-friendly layout updates
