@@ -3,6 +3,9 @@ name: Deploy
 on:
     push:
         branches: [main] # direct pushes are blocked, so this means: after a PR merge
+        paths-ignore: # docgen PRs only change these; no new image needed
+            - 'docs/**'
+            - 'CHANGELOG.md'
     workflow_dispatch: # manual (re)deploy from the Actions tab
 
 concurrency:
@@ -72,7 +75,7 @@ jobs:
                         echo "FRONTEND_TAG=$TAG" >> .env
                       fi
                       docker compose pull frontend
-                      docker compose up -d frontend
+                      docker compose up -d frontend caddy # also starts Caddy if it is not running; leaves it alone otherwise
                       docker logout ghcr.io
                       # Wait until the site answers inside the Docker network
                       for i in $(seq 1 20); do
